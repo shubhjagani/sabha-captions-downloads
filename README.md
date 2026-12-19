@@ -2,7 +2,7 @@
 
 Live Gujarati-to-English or English-to-Gujarati captions from a microphone, Dante feed, or audio playing in other Mac apps.
 
-**[Download the Mac installer (0.2.20)](https://github.com/shubhjagani/sabha-captions-downloads/releases/download/v0.2.20/Sabha-Captions-0.2.20-arm64.dmg)** · [Latest release](https://github.com/shubhjagani/sabha-captions-downloads/releases/latest)
+**[Download the Mac installer (0.2.21)](https://github.com/shubhjagani/sabha-captions-downloads/releases/download/v0.2.21/Sabha-Captions-0.2.21-arm64.dmg)** · [Latest release](https://github.com/shubhjagani/sabha-captions-downloads/releases/latest)
 
 No GitHub account is required to download. This repository contains installers and installation instructions.
 
@@ -15,8 +15,8 @@ No GitHub account is required to download. This repository contains installers a
 
 1. Download and open the DMG, then drag **Sabha Captions** into **Applications**.
 2. Open Sabha Captions from Applications.
-3. If you want to caption audio from other apps, choose **Set up System Audio** and follow the permission prompts. You can skip this step for a microphone or Dante feed.
-4. Choose an audio input and click **Start captions**. Choose **System audio** to caption YouTube, music, or other apps. Microphone access is handled in the main audio input controls.
+3. Click **Input** under the preview to choose a microphone, a Dante feed or **System audio**. For audio playing on your Mac, use **Set up System Audio** if macOS asks for permission.
+4. Click **Start captions**. Click **Output** to choose your display or video hardware. Start the output separately.
 
 The app is Developer ID signed as **Pause Inc** and notarized by Apple. It requires no separate Node.js installation or virtual audio driver for system audio.
 
@@ -26,7 +26,11 @@ The installer includes the configured shared Soniox project key; no key entry is
 
 Open **Presets** on the Mac to save up to six caption styles and six Mac setups. A setup includes caption appearance, translation, timing, audio input, Dante and video output settings.
 
-To control the Mac from your phone, open **Session → Remote control** and scan the pairing QR code. In **Appearance**, preview your changes and tap **Apply appearance**. You can switch styles while captions are live. Stop captions and video outputs before recalling a full setup, then start the outputs you want to use.
+To pair a phone, click **Remote control** in the Mac title bar and turn on **Allow**. Scan the QR code or enter the room code and PIN at [sabhacaptions.app/remote](https://sabhacaptions.app/remote).
+
+Open **Appearance** on the Mac or **Caption appearance** on the remote. Drag a caption box to move it. Drag a corner sideways to change the width or vertically to change the number of visible rows. Font size stays fixed. Choose **Apply appearance** to change the output or **Discard** to leave it as it is.
+
+Choose **Save new** to keep a separate copy or **Update** to replace a saved preset. You can apply styles live. Stop captions and video outputs before recalling a full setup, then start the feeds you need.
 
 ## Automatic updates
 
@@ -34,4 +38,4 @@ Version 0.2.18 and later support automatic updates. The app checks shortly after
 
 If you have version 0.2.17 or earlier, install this release manually once to enable future automatic updates. Keep the app in Applications.
 
-[Release details and file checksum](https://github.com/shubhjagani/sabha-captions-downloads/releases/tag/v0.2.20)
+[Release details and file checksum](https://github.com/shubhjagani/sabha-captions-downloads/releases/tag/v0.2.21)
