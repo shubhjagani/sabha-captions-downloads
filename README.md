@@ -2,7 +2,7 @@
 
 Live Gujarati-to-English or English-to-Gujarati captions from a microphone, Dante feed, or audio playing in other Mac apps.
 
-**[Download the Mac installer (0.2.21)](https://github.com/shubhjagani/sabha-captions-downloads/releases/download/v0.2.21/Sabha-Captions-0.2.21-arm64.dmg)** · [Latest release](https://github.com/shubhjagani/sabha-captions-downloads/releases/latest)
+**[Download the Mac installer (0.2.22)](https://github.com/shubhjagani/sabha-captions-downloads/releases/download/v0.2.22/Sabha-Captions-0.2.22-arm64.dmg)** · [Latest release](https://github.com/shubhjagani/sabha-captions-downloads/releases/latest)
 
 No GitHub account is required to download. This repository contains installers and installation instructions.
 
@@ -30,6 +30,8 @@ To pair a phone, click **Remote control** in the Mac title bar and turn on **All
 
 Open **Appearance** on the Mac or **Caption appearance** on the remote. Drag a caption box to move it. Drag a corner sideways to change the width or vertically to change the number of visible rows. Font size stays fixed. Choose **Apply appearance** to change the output or **Discard** to leave it as it is.
 
+New setups show three English rows and two Gujarati rows. Saved row counts stay the same. To give the audience more reading time, open **Appearance → Text**, increase **English visible rows**, and choose **Apply appearance**.
+
 Choose **Save new** to keep a separate copy or **Update** to replace a saved preset. You can apply styles live. Stop captions and video outputs before recalling a full setup, then start the feeds you need.
 
 ## Automatic updates
@@ -38,4 +40,4 @@ Version 0.2.18 and later support automatic updates. The app checks shortly after
 
 If you have version 0.2.17 or earlier, install this release manually once to enable future automatic updates. Keep the app in Applications.
 
-[Release details and file checksum](https://github.com/shubhjagani/sabha-captions-downloads/releases/tag/v0.2.21)
+[Release details and file checksum](https://github.com/shubhjagani/sabha-captions-downloads/releases/tag/v0.2.22)
